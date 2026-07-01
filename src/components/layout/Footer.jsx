@@ -9,8 +9,12 @@ export function Footer() {
 
         {/* Brand details */}
         <div>
-          <Link to="/" className="flex items-center gap-8 mb-16">
-
+          <Link to="/" className="flex items-center gap-12 mb-16">
+            <img 
+              src="/images/logo-cropped.jpg" 
+              alt="Hotel Sri Punjabi's Dhaba Logo" 
+              className="w-10 h-10 rounded-full object-cover border border-saffron-500/30"
+            />
             <div>
               <h2 className="font-serif font-bold text-[20px] leading-none text-white">
                 Sri Punjabi's

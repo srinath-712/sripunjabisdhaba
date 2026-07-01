@@ -25,10 +25,15 @@ export function Navbar() {
         {/* Brand Logo */}
         <Link
           to="/"
-          className="font-serif font-medium text-[16px] leading-none tracking-wide"
+          className="flex items-center gap-10 font-serif font-medium text-[16px] leading-none tracking-wide"
           style={{ color: '#C9922A' }}
         >
-          Sri Punjabi's Dhaba
+          <img 
+            src="/images/logo-cropped.jpg" 
+            alt="Hotel Sri Punjabi's Dhaba Logo" 
+            className="w-8 h-8 rounded-full object-cover border border-saffron-500/30"
+          />
+          <span>Sri Punjabi's Dhaba</span>
         </Link>
 
         {/* Desktop Menu */}
